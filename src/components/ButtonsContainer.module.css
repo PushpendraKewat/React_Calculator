@@ -1,0 +1,52 @@
+.buttonsContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 16px;
+}
+
+/* Base button style */
+.button {
+  padding: 18px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Number buttons */
+.button:not(.operator):not(.clear):not(.equals) {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Operator buttons (+ - * /) */
+.operator {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+/* Clear button */
+.clear {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Equals button */
+.equals {
+  background: #bbf7d0;
+  color: #166534;
+}
